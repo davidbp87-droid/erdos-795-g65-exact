@@ -1,0 +1,10 @@
+{
+  "problem": 795,
+  "definition": "g(n) = maximum size of A subset of {1,...,n} with all subset products distinct (OEIS A401472)",
+  "exact": {"65": 24},
+  "witness_24_in_65": [13,19,21,22,24,25,29,30,31,33,34,37,41,43,46,47,49,53,54,59,61,63,64,65],
+  "lower_bounds": {"65":24,"66":24,"67":25,"68":25,"69":25,"70":25,"71":26,"72":26,"73":27,"74":27,"75":27,"76":27,"77":27,"78":27,"79":28,"80":28,"81":28,"82":28,"83":29},
+  "upper_bounds_conditional_on_cited_F4": {"66":25,"67":26,"68":26,"69":26,"70":26,"71":27,"72":27,"73":28,"74":28,"75":28,"76":28,"77":28,"78":28,"79":29,"80":29,"81":30,"82":30,"83":31},
+  "upper_bound_65": "24, proved here by SAT UNSAT (solver-trusted, reproduced CaDiCaL + Glucose; all relation clauses verified genuine exactly)",
+  "note": "g(65)=24 exact. Bounds for 66..83: lower by explicit witnesses, upper conditional on cited F4 table (EPAD q7bsjv)."
+}
